@@ -1,0 +1,214 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height: 100vh;
+}
+
+.app{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container{
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.title{
+  text-align: center;
+  font-size: 34px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.error{
+  background: #ffe5e5;
+  color: #d8000c;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.student-form{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.student-form input{
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.student-form input:focus{
+  border-color: #4facfe;
+  box-shadow: 0 0 8px rgba(79,172,254,0.4);
+}
+
+.student-form button{
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.student-form button:hover{
+  background: #008cff;
+  transform: translateY(-2px);
+}
+
+.student-form button:active{
+  transform: scale(0.97);
+}
+
+.table-container{
+  overflow-x: auto;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead{
+  background: #4facfe;
+  color: white;
+}
+
+th{
+  padding: 16px;
+  font-size: 18px;
+}
+
+td{
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+tbody tr{
+  transition: 0.3s;
+}
+
+tbody tr:hover{
+  background: #f5f9ff;
+}
+
+.delete-btn{
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.delete-btn:hover{
+  background: #d93636;
+  transform: scale(1.05);
+}
+
+.delete-btn:active{
+  transform: scale(0.95);
+}
+
+.empty{
+  color: #777;
+  padding: 25px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px){
+
+  .container{
+    padding: 25px;
+  }
+
+  .title{
+    font-size: 28px;
+  }
+
+  .student-form{
+    grid-template-columns: 1fr;
+  }
+
+  .student-form button{
+    width: 100%;
+  }
+
+  table{
+    min-width: 600px;
+  }
+
+  th{
+    font-size: 16px;
+  }
+
+  td{
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px){
+
+  .container{
+    padding: 18px;
+  }
+
+  .title{
+    font-size: 24px;
+  }
+
+  .student-form input{
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .student-form button{
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  th,
+  td{
+    padding: 12px;
+  }
+
+  .delete-btn{
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
